@@ -6,7 +6,7 @@ package dm
 
 import (
 	"bytes"
-	"dm/util"
+	"github.com/zjbobingtech/dm/util"
 	"io"
 	"math/big"
 	"strconv"

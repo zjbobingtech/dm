@@ -6,7 +6,7 @@
 package dm
 
 import (
-	"dm/util"
+	"github.com/zjbobingtech/dm/util"
 	"math/rand"
 	"strconv"
 	"sync"

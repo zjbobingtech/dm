@@ -8,7 +8,7 @@ import (
 	"context"
 	"database/sql"
 	"database/sql/driver"
-	"dm/i18n"
+	"github.com/zjbobingtech/dm/i18n"
 	"net"
 	"sync"
 )
@@ -38,7 +38,7 @@ func driverInit(svcConfPath string) {
 
 type DmDriver struct {
 	filterable
-	mu           sync.Mutex
+	mu sync.Mutex
 	//readPropMutex sync.Mutex
 }
 
@@ -113,6 +113,6 @@ func (d *DmDriver) openConnector(dsn string) (*DmConnector, error) {
 	return connector, nil
 }
 
-func GetDriverVersion() string{
+func GetDriverVersion() string {
 	return version
 }

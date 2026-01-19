@@ -6,7 +6,7 @@ package dm
 
 import (
 	"database/sql/driver"
-	"dm/util"
+	"github.com/zjbobingtech/dm/util"
 	"math"
 	"strconv"
 	"strings"

@@ -6,8 +6,8 @@
 package dm
 
 import (
-	"dm/util"
 	"fmt"
+	"github.com/zjbobingtech/dm/util"
 	"math"
 	"strconv"
 	"strings"

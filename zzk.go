@@ -6,8 +6,8 @@ package dm
 
 import (
 	"bytes"
-	"dm/parser"
-	"dm/util"
+	"github.com/zjbobingtech/dm/parser"
+	"github.com/zjbobingtech/dm/util"
 	"strconv"
 	"strings"
 )

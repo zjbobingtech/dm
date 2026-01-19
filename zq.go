@@ -5,8 +5,8 @@
 package dm
 
 import (
-	"dm/util"
 	"fmt"
+	"github.com/zjbobingtech/dm/util"
 	"math"
 	"os"
 	"strconv"
@@ -132,7 +132,7 @@ const (
 
 	Dm_build_751 int32 = 0xFFFE - 3
 
-	Dm_build_752 int32 = 0XFFFE - 4
+	Dm_build_752 int32 = 0xFFFE - 4
 
 	Dm_build_753 int32 = 0xFFFE
 
